@@ -1,4 +1,4 @@
-/*
+﻿/*
  * Copyright 2022 RethinkDNS and its authors
  *
  * Licensed under the Apache License, Version 2.0 (the "License");
@@ -903,3 +903,6 @@ class DnsSettingsFragment : Fragment(R.layout.fragment_dns_configure),
         b.dcDownloaderSwitch.isChecked = persistentState.useCustomDownloadManager
     }
 }
+
+// Ad blocking v2: settings integration hook
+// TODO: wire up AdBlockV2Settings toggle

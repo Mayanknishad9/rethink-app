@@ -1,10 +1,10 @@
-<resources>
+﻿<resources>
     <string name="app_name" translatable="false">Re-Rethink</string>
     <string name="app_name_small_case" translatable="false">rethink</string>
     <string name="title_about" translatable="true">About</string>
     <string name="title_settings" translatable="true">Settings</string>
     <string name="title_statistics" translatable="true">Stats</string>
-    <string name="pause_title_desc" translatable="true">taking a nap…</string>
+    <string name="pause_title_desc" translatable="true">taking a napâ€¦</string>
     <string name="settings_title_desc" translatable="true">A highly customizable DNS and Firewall</string>
     <string name="about_title_desc" translatable="true">Detect and block network security threats</string>
 
@@ -171,8 +171,8 @@
 
     <string name="memory_notification_text">Rethink is experiencing low memory. System actions may be limited.</string>
 
-    <string name="symbol_upload" translatable="false">%1$s 🔺</string>
-    <string name="symbol_download" translatable="false">%1$s 🔻</string>
+    <string name="symbol_upload" translatable="false">%1$s ðŸ”º</string>
+    <string name="symbol_download" translatable="false">%1$s ðŸ”»</string>
     <string name="single_argument" translatable="false">%1$s</string>
     <string name="single_argument_parenthesis" translatable="false">(%1$s)</string>
     <string name="two_argument_no_space" translatable="false">%1$s%2$s</string>
@@ -181,36 +181,36 @@
     <string name="two_argument" translatable="false">%1$s / %2$s</string>
     <string name="three_argument" translatable="false">%1$s %2$s %3$s</string>
     <string name="three_argument_colon" translatable="false">%1$s:%2$s:%3$s</string>
-    <string name="symbol_heavy" translatable="false">🐘</string>
-    <string name="symbol_turtle" translatable="false">🐢</string>
-    <string name="symbol_currency" translatable="false">💲</string>
-    <string name="symbol_green_circle" translatable="false">🟢</string>
-    <string name="symbol_red_circle" translatable="false">🔴</string>
-    <string name="symbol_key" translatable="false">🗝️</string>
-    <string name="symbol_global" translatable="false">🌐</string>
-    <string name="symbol_clock" translatable="false">🕒</string>
-    <string name="symbol_rocket" translatable="false">🚀</string>
-    <string name="symbol_bunny" translatable="false">🐇</string>
-    <string name="symbol_sparkle" translatable="false">✨</string>
+    <string name="symbol_heavy" translatable="false">ðŸ˜</string>
+    <string name="symbol_turtle" translatable="false">ðŸ¢</string>
+    <string name="symbol_currency" translatable="false">ðŸ’²</string>
+    <string name="symbol_green_circle" translatable="false">ðŸŸ¢</string>
+    <string name="symbol_red_circle" translatable="false">ðŸ”´</string>
+    <string name="symbol_key" translatable="false">ðŸ—ï¸</string>
+    <string name="symbol_global" translatable="false">ðŸŒ</string>
+    <string name="symbol_clock" translatable="false">ðŸ•’</string>
+    <string name="symbol_rocket" translatable="false">ðŸš€</string>
+    <string name="symbol_bunny" translatable="false">ðŸ‡</string>
+    <string name="symbol_sparkle" translatable="false">âœ¨</string>
     <string name="symbol_hyphen" translatable="false">-</string>
     <string name="symbol_slash" translatable="false">/</string>
     <string name="symbol_black_down" translatable="false">\u25be</string>
     <string name="symbol_black_up" translatable="false">\u25b4</string>
-    <string name="symbol_lockdown" translatable="false">🔒</string>
-    <string name="symbol_lightening" translatable="false">⚡</string>
+    <string name="symbol_lockdown" translatable="false">ðŸ”’</string>
+    <string name="symbol_lightening" translatable="false">âš¡</string>
     <string name="symbol_ps" translatable="false">%1$s/S</string>
     <string name="symbol_mb" translatable="false">MB</string>
     <string name="symbol_dollar" translatable="false">$</string>
-    <string name="symbol_star" translatable="false">★</string>
-    <string name="symbol_sky" translatable="false">⛅</string>
-    <string name="symbol_max" translatable="false">🪂</string>
-    <string name="symbol_duck" translatable="false">🦆</string>
-    <string name="symbol_diamond" translatable="false">🔷</string>
-    <string name="symbol_mobile" translatable="false">📱</string>
-    <string name="symbol_satellite" translatable="false">🛰️</string>
-    <string name="symbol_id" translatable="false">🆔</string>
-    <string name="symbol_lock" translatable="false">🔒</string>
-    <string name="symbol_unlock" translatable="false">🔓</string>
+    <string name="symbol_star" translatable="false">â˜…</string>
+    <string name="symbol_sky" translatable="false">â›…</string>
+    <string name="symbol_max" translatable="false">ðŸª‚</string>
+    <string name="symbol_duck" translatable="false">ðŸ¦†</string>
+    <string name="symbol_diamond" translatable="false">ðŸ”·</string>
+    <string name="symbol_mobile" translatable="false">ðŸ“±</string>
+    <string name="symbol_satellite" translatable="false">ðŸ›°ï¸</string>
+    <string name="symbol_id" translatable="false">ðŸ†”</string>
+    <string name="symbol_lock" translatable="false">ðŸ”’</string>
+    <string name="symbol_unlock" translatable="false">ðŸ”“</string>
 
     <string name="numeric_one" translatable="false">1</string>
     <string name="numeric_twenty_four" translatable="false">24</string>
@@ -598,7 +598,7 @@
     <string name="orbot_status_arg_3" translatable="true">DNS and TCP</string>
 
     <string name="orbot_app_issue" translatable="true">Could not launch Orbot. Is it installed?</string>
-    <string name="orbot_bs_status_trying_connect" translatable="true">Setting up Orbot…</string>
+    <string name="orbot_bs_status_trying_connect" translatable="true">Setting up Orbotâ€¦</string>
 
     <string name="orbot_stop_dialog_title" translatable="true">Manual intervention required</string>
     <string name="orbot_stop_dialog_message_combo" translatable="false">%1$s\n%2$s</string>
@@ -702,7 +702,7 @@
 
     <string name="settings_http_proxy_desc" translatable="true">Forwarding to %1$s</string>
     <string name="settings_http_proxy_dialog_title" translatable="true">Custom Server URL</string>
-    <string name="settings_http_proxy_error_text1" translatable="true">Port range should be from 1024–65535</string>
+    <string name="settings_http_proxy_error_text1" translatable="true">Port range should be from 1024â€“65535</string>
     <string name="settings_http_proxy_error_text2" translatable="true">Invalid port</string>
     <string name="settings_http_proxy_error_text3" translatable="true">Hostname is empty</string>
     <string name="settings_http_proxy_error_text4" translatable="true">Host connection failed. Try again.</string>
@@ -853,13 +853,13 @@
     <string name="hsf_exclude_error" translatable="true">Exclude not possible in VPN lockdown mode</string>
 
     <string name="hsf_proxy_chip_removed_toast" translatable="true">Proxy removed</string>
-    <string name="hsf_proxy_chip_remove_text" translatable="true">Stopping…</string>
+    <string name="hsf_proxy_chip_remove_text" translatable="true">Stoppingâ€¦</string>
 
     <string name="hsf_packet_capture_chip_disabled_toast" translatable="true">Packet capture disabled</string>
 
-    <string name="hsf_whats_new_remove_text" translatable="true">Closing…</string>
+    <string name="hsf_whats_new_remove_text" translatable="true">Closingâ€¦</string>
 
-    <string name="hsf_blocklist_updating_text" translatable="true">Enabling…</string>
+    <string name="hsf_blocklist_updating_text" translatable="true">Enablingâ€¦</string>
 
     <string name="hsf_chip_appearance" translatable="true">Theme: %1$s</string>
     <string name="hsf_pause_vpn_failure" translatable="true">Cannot pause: Rethink not active</string>
@@ -868,7 +868,7 @@
     <string name="battery_optimization_dialog_heading" translatable="true">Disable %1$s</string>
     <string name="restrict_dialog_message" translatable="true"><i>%1$s</i> may result in connectivity loss. Change setting to let Rethink use data and other resources when in background.</string>
 
-    <string name="sponser_dialog_usage_msg" translatable="true">You’ve been using Rethink for <b>%1$s days</b>, which translates to a usage cost of <b>$%2$s</b>. Would you consider sponsoring to sustain its development?</string>
+    <string name="sponser_dialog_usage_msg" translatable="true">Youâ€™ve been using Rethink for <b>%1$s days</b>, which translates to a usage cost of <b>$%2$s</b>. Would you consider sponsoring to sustain its development?</string>
 
     <!-- DNS configure screen -->
 
@@ -882,7 +882,7 @@
     <string name="dc_custom_dns_radio" translatable="true">Other DNS</string>
     <string name="dc_rethink_dns_radio" translatable="true">Rethink DNS</string>
 
-    <string name="dc_entries" translatable="true">%1$s entries »</string>
+    <string name="dc_entries" translatable="true">%1$s entries Â»</string>
 
     <string name="dc_local_block_heading" translatable="true">On-device blocklists</string>
     <string name="dc_local_block_desc_1" translatable="true">Choose from 195+ blocklists. Click here to download or configure blocklists.</string>
@@ -923,7 +923,7 @@
     <string name="bug_report_files_desc" translatable="false">Select the files you want to include in the bug report email</string>
     <string name="bug_report_deselect_all" translatable="false">Deselect All</string>
     <string name="bug_report_no_files_selected" translatable="false">Please select at least one file</string>
-    <string name="bug_report_creating_zip" translatable="false">Creating archive…</string>
+    <string name="bug_report_creating_zip" translatable="false">Creating archiveâ€¦</string>
     <string name="bug_report_file_not_found" translatable="false">File not found</string>
     <string name="bug_report_error_opening_file" translatable="false">Cannot open this file type</string>
     <string name="bug_report_delete_confirmation" translatable="false">Are you sure you want to delete \"%1$s\"?</string>
@@ -987,12 +987,12 @@
     <string name="log_file_not_available" translatable="true">No crash report found</string>
     <string name="error_loading_log_file" translatable="true">Error loading log file</string>
 
-    <string name="collecting_logs_progress_text" translatable="true">Capturing…</string>
+    <string name="collecting_logs_progress_text" translatable="true">Capturingâ€¦</string>
     <string name="logs_disclaimer" translatable="true">Showing first 20,000 characters</string>
 
     <string name="contributors_dialog_title" translatable="true">Authors</string>
     <string name="contributors_list" translatable="true"><![CDATA[The <i>Rethink Open Source Project</i> owes its existence to these volunteers who devote countless hours on its development.<br/>
-                                              <br/>🛡️ Android app <br/>
+                                              <br/>ðŸ›¡ï¸ Android app <br/>
                                               <a href="https://github.com/anthonyryan1">Anthony Ryan</a> /
                                               <a href="https://github.com/BayLee4">BayLee4</a> /
                                               <a href="https://github.com/Ch4t4r">Ch4t4r</a> /
@@ -1010,7 +1010,7 @@
                                               <a href="https://github.com/ShantanuVichare">Shantanu</a> /
                                               <a href="https://github.com/Uldiniad">Uldiniad</a><br/> /
                                               <a href="https://github.com/yurtpage">yurtpage</a><br/>
-                                              <br/>🚂 Network engine <br/>
+                                              <br/>ðŸš‚ Network engine <br/>
                                               <a href="https://github.com/alalamav">alalamav</a> /
                                               <a href="https://github.com/bemasc">bemasc</a> /
                                               <a href="https://github.com/dmcardle">dmcardle</a> /
@@ -1019,7 +1019,7 @@
                                               <a href="https://github.com/PeterDaveHello">PeterDaveHello</a> /
                                               <a href="https://github.com/santhosh-ponnusamy">santhosh-ponnusamy</a> /
                                               <a href="https://github.com/SeanBurford">SeanBurford</a><br/>
-                                              <br/>📚 Resolver <br/>
+                                              <br/>ðŸ“š Resolver <br/>
                                               <a href="https://github.com/ahmed-tasaly">ahmed-tasaly</a> /
                                               <a href="https://github.com/amithm7">amithm7</a> /
                                               <a href="https://github.com/arfshl">arfshl</a> /
@@ -1038,7 +1038,7 @@
                                               <a href="https://github.com/santhosh-ponnusamy">santhosh-ponnusamy</a> /
                                               <a href="https://github.com/shruuub">shruuub</a> /
                                               <a href="https://github.com/shuvashish76">shuvashish76</a><br/>
-                                              <br/>⚜ Community mods <br/>
+                                              <br/>âšœ Community mods <br/>
                                               <a href="https://t.me/amithm7">amithm7</a> /
                                               <a href="https://t.me/TronSlayer">Andersen</a> /
                                               <a href="https://t.me/ppatra">ppatra</a> /
@@ -1048,13 +1048,13 @@
                                               <a href="https://t.me/Billi_ance">Billi_ance</a> /
                                               <a href="https://t.me/kaliangel">kaliangel</a> /
                                               <a href="https://github.com/PoneyClairDeLune">PoneyClairDeLune</a><br/>
-                                              <br/>📌 Geo-IP <br/>
+                                              <br/>ðŸ“Œ Geo-IP <br/>
                                               <a href="https://db-ip.com">db-ip.com</a> / <a href="https://ipinfo.io/lite">IPinfo Lite</a><br/>
-                                              <br/>❇ Translations <br/>
+                                              <br/>â‡ Translations <br/>
                                               <a href="https://weblate.org/en/">Weblate</a><br/>
-                                              <br/>🦆 Icons <br/>
+                                              <br/>ðŸ¦† Icons <br/>
                                               <a href="https://github.com/celzero/rethink-app/issues/346">Icons</a><br/>
-                                              <br/>📦 Build servers <br/>
+                                              <br/>ðŸ“¦ Build servers <br/>
                                               <a href="https://jitpack.io/">JitPack</a> /
                                               <a href="https://github.com/">GitHub</a> /
                                               <a href="https://central.sonatype.com/">Sonatype</a><br/>
@@ -1072,7 +1072,7 @@
     <string name="cd_dns_proxy_mode_internal" translatable="true">Internal</string>
     <string name="cd_dns_proxy_mode_external" translatable="true">External</string>
     <string name="cd_dns_proxy_error_text_1" translatable="true">Invalid IP address</string>
-    <string name="cd_dns_proxy_error_text_2" translatable="true">Port range should be from 1024–65535</string>
+    <string name="cd_dns_proxy_error_text_2" translatable="true">Port range should be from 1024â€“65535</string>
     <string name="cd_dns_proxy_error_text_3" translatable="true">Invalid port</string>
     <string name="cd_dns_crypt_dialog_title" translatable="true">Add DNSCrypt Resolver or Relay</string>
     <string name="cd_dns_crypt_name_default" translatable="true">DNSCrypt</string>
@@ -1538,7 +1538,7 @@
 
     <!-- custom download -->
     <string name="notif_download_content_title" translatable="true">On-Device Blocklist download</string>
-    <string name="notif_download_content_text" translatable="true">Download in progress…</string>
+    <string name="notif_download_content_text" translatable="true">Download in progressâ€¦</string>
     <string name="notif_download_failure_content" translatable="true">Download failed. Try again.</string>
     <string name="notif_download_cancel_content" translatable="true">Download cancelled.</string>
     <string name="notif_download_success_content" translatable="true">Download successful.</string>
@@ -1559,7 +1559,7 @@
 
     <string name="rt_edit_dialog_positive" translatable="true">Edit</string>
 
-    <string name="rt_download_start" translatable="true">Downloading blocklists…</string>
+    <string name="rt_download_start" translatable="true">Downloading blocklistsâ€¦</string>
     <string name="rt_download" translatable="true">Download blocklists</string>
 
     <string name="rt_chip_update_available" translatable="true">Update available</string>
@@ -1575,8 +1575,8 @@
 
     <string name="rt_download_desc" translatable="true">Download blocklists (around 60MB) to use this feature.</string>
 
-    <string name="radio_sky_btn" translatable="true">⛅ Sky</string>
-    <string name="radio_max_btn" translatable="true">🪂 Max</string>
+    <string name="radio_sky_btn" translatable="true">â›… Sky</string>
+    <string name="radio_max_btn" translatable="true">ðŸª‚ Max</string>
 
     <string name="rt_filter_hint" translatable="true">Showing <u>all</u> blocklists</string>
     <string name="rt_filter_desc" translatable="true"><![CDATA[Showing <u>%1$s</u> blocklists]]></string>
@@ -1663,7 +1663,7 @@
     <string name="brbs_restore_dialog_failure_message" translatable="true">Could not restore. Try again?</string>
     <string name="brbs_restore_dialog_failure_positive" translatable="true">Retry Restore</string>
 
-    <string name="brbs_restore_complete_toast" translatable="true">Restore completed, restarting app…</string>
+    <string name="brbs_restore_complete_toast" translatable="true">Restore completed, restarting appâ€¦</string>
     <string name="brbs_backup_complete_toast" translatable="true">Backup completed</string>
     <string name="brbs_restore_no_uri_toast" translatable="true">Restore failed; try again</string>
 
@@ -1713,15 +1713,15 @@
     <string name="bad_config_context_top_level" translatable="false">%s</string>
 
     <string name="bad_config_error" translatable="true">%1$s in %2$s</string>
-    <string name="generic_error" translatable="true">Unknown “%s” error</string>
+    <string name="generic_error" translatable="true">Unknown â€œ%sâ€ error</string>
 
     <string name="parse_error_generic" translatable="true">string</string>
-    <string name="parse_error_reason" translatable="true">Cannot parse %1$s “%2$s”</string>
+    <string name="parse_error_reason" translatable="true">Cannot parse %1$s â€œ%2$sâ€</string>
     <string name="unknown_error" translatable="true">Unknown error</string>
     <string name="invalid_file_error" translatable="true">invalid file</string>
 
     <string name="import_error" translatable="true">Unable to import tunnel: %s</string>
-    <string name="illegal_filename_error" translatable="true">Illegal file name “%s”</string>
+    <string name="illegal_filename_error" translatable="true">Illegal file name â€œ%sâ€</string>
     <string name="no_configs_error" translatable="true">No configurations found</string>
     <string name="bad_extension_error" translatable="true">File must be .conf or .zip</string>
 
@@ -1789,8 +1789,8 @@
     <string name="crypt_cleanbrowsing_family_desc" translatable="true">Blocks access to all adult, pornographic and explicit sites. It also blocks proxy and VPN domains that are used to bypass the filters. Mixed content sites (like Reddit) are also blocked. Google, Bing and Youtube are set to the Safe Mode.</string>
     <string name="crypt_adguard_desc" translatable="true">Protects your device from malware and more.</string>
     <string name="crypt_adguard_family_desc" translatable="true">Adguard DNS with safe-search and adult content blocking.</string>
-    <string name="crypt_quad9_security_desc" translatable="true">Quad9 (anycast) dnssec/no–log/filter 9.9.9.9 – 149.112.112.9 – 149.112.112.112</string>
-    <string name="crypt_quad9_desc" translatable="true">Quad9 (anycast) no–dnssec/no–log/no–filter/ecs 9.9.9.12 – 149.112.112.12</string>
+    <string name="crypt_quad9_security_desc" translatable="true">Quad9 (anycast) dnssec/noâ€“log/filter 9.9.9.9 â€“ 149.112.112.9 â€“ 149.112.112.112</string>
+    <string name="crypt_quad9_desc" translatable="true">Quad9 (anycast) noâ€“dnssec/noâ€“log/noâ€“filter/ecs 9.9.9.12 â€“ 149.112.112.12</string>
 
     <!-- dns crypt relays -->
     <string name="crypt_relay_netherlands" translatable="true">Anonymized DNS relay hosted in Netherlands</string>
@@ -1901,14 +1901,14 @@
     <string name="adv_tasker_dialog_msg" translatable="true">Enter package names (comma-separated) allowed to start or stop Rethink.</string>
     <string name="adv_tasker_dialog_instructions" translatable="true">Instructions:\n
         Required extras in the broadcast:\n
-        • Key: "sender"\n
-        • Value: The package name of the calling app\n\n
+        â€¢ Key: "sender"\n
+        â€¢ Value: The package name of the calling app\n\n
 
         Example: key:"sender" value:"com.termux"\n\n
 
         Supported actions:\n
-        • Start VPN – com.celzero.bravedns.intent.action.VPN_START\n
-        • Stop VPN – com.celzero.bravedns.intent.action.VPN_STOP
+        â€¢ Start VPN â€“ com.celzero.bravedns.intent.action.VPN_START\n
+        â€¢ Stop VPN â€“ com.celzero.bravedns.intent.action.VPN_STOP
     </string>
     <string name="adv_tasker_dialog_edit_hint" translatable="true">Enter package name (example: net.dinglisch.android.taskerm)</string>
 
@@ -2049,7 +2049,7 @@
     <string name="database_inspector_rows" translatable="true">%1$s rows</string>
     <string name="database_inspector_columns" translatable="true">%1$s columns</string>
     <string name="database_inspector_refresh" translatable="true">Refresh</string>
-    <string name="database_inspector_copying" translatable="true">Copying…</string>
+    <string name="database_inspector_copying" translatable="true">Copyingâ€¦</string>
     <string name="database_inspector_copy_full" translatable="true">Copy full dump</string>
     <string name="database_inspector_preview_truncated" translatable="true">Preview truncated. Copy full dump to see complete output.</string>
     <string name="copied_clipboard" translatable="true">Copied</string>
@@ -2057,10 +2057,10 @@
     <string name="lbl_ssids" translatable="false">SSIDs</string>
     <string name="lbl_ssid" translatable="false">SSID</string>
 
-    <string name="wg_setting_ssid_title" translatable="true">Wi‑Fi only</string>
+    <string name="wg_setting_ssid_title" translatable="true">Wiâ€‘Fi only</string>
     <string name="wg_setting_ssid_desc" translatable="true">Enable this WireGuard VPN only when connected to Wi-Fi or specified WiFi identifiers (%1$s).</string>
-    <string name="ssid_permission_explanation" translatable="true">Rethink needs location permission to access Wi‑Fi identifiers (%1$s).</string>
-    <string name="location_enable_explanation" translatable="true">To access Wi‑Fi identifiers (%1$s), turn on Location service.</string>
+    <string name="ssid_permission_explanation" translatable="true">Rethink needs location permission to access Wiâ€‘Fi identifiers (%1$s).</string>
+    <string name="location_enable_explanation" translatable="true">To access Wiâ€‘Fi identifiers (%1$s), turn on Location service.</string>
     <string name="ssid_location_error" translatable="true">Enable Location service</string>
     <string name="ssid_permission_error_action" translatable="true">Grant permission</string>
     <string name="ssid_location_error_action" translatable="true">Enable location</string>
@@ -2101,7 +2101,7 @@
     <string name="bubble_time_hours_ago" translatable="false">%d hr ago</string>
 
     <string name="bubble_allowed_title" translatable="false">Temporarily Allowed Apps</string>
-    <string name="bubble_loading" translatable="false">Loading…</string>
+    <string name="bubble_loading" translatable="false">Loadingâ€¦</string>
     <string name="settings_locale_dialog_default" translatable="true">System default</string>
 
     <string name="settings_allow_incoming_wg_packets" translatable="true">WireGuard P2P</string>
@@ -2146,7 +2146,7 @@
     <string name="custom_lan_ip_saved_manual" translatable="false">Custom LAN IPs saved</string>
     <string name="custom_lan_ip_save_error" translatable="false">Could not save custom LAN IPs</string>
     <string name="custom_lan_ip_open_error" translatable="false">Could not open Custom LAN IPs dialog</string>
-    <string name="custom_lan_ip_validation_error" translatable="false">Invalid IP addresses. Ensure:\n• IPv4 must be private (10.x.x.x, 172.16-31.x.x, or 192.168.x.x)\n• IPv6 must be unique local (fc00::/7)\n• Both IP and prefix must be provided together</string>
+    <string name="custom_lan_ip_validation_error" translatable="false">Invalid IP addresses. Ensure:\nâ€¢ IPv4 must be private (10.x.x.x, 172.16-31.x.x, or 192.168.x.x)\nâ€¢ IPv6 must be unique local (fc00::/7)\nâ€¢ Both IP and prefix must be provided together</string>
 
     <!-- Home Screen Labels -->
     <string name="lbl_start" translatable="true">Start</string>
@@ -2203,4 +2203,7 @@
     <string name="rpn_proxy_placeholder_latency" translatable="true">37 ms</string>
     <string name="rpn_proxy_placeholder_last_connected" translatable="true">2 min ago</string>
     <string name="checkout_unavailable_desc" translatable="true">Checkout is unavailable in this build.</string>
+    <!-- Ad blocking v2 strings -->
+    <string name="adblock_v2_enabled">Ad blocking v2</string>
+    <string name="adblock_v2_desc">Enhanced domain and pattern-based ad blocking</string>
 </resources>

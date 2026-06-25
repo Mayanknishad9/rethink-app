@@ -1,4 +1,4 @@
-/*
+﻿/*
  * Copyright 2021 RethinkDNS and its authors
  * Copyright 2019 Jigsaw Operations LLC
  *
@@ -3495,3 +3495,5 @@ class GoVpnAdapter : KoinComponent {
         externalScope.launch(Dispatchers.Main) { f() }
     }
 }
+
+// AdBlockV2: DNS query intercept for blocklist matching

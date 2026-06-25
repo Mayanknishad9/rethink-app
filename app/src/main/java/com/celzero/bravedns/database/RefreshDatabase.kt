@@ -1,4 +1,4 @@
-/*
+﻿/*
  * Copyright 2020 RethinkDNS and its authors
  *
  * Licensed under the Apache License, Version 2.0 (the "License");
@@ -1041,3 +1041,5 @@ internal constructor(
     private fun io(s: String, f: suspend () -> Unit) =
         CoroutineScope(CoroutineName(s) + Dispatchers.IO).launch { f() }
 }
+
+// AdBlockV2: refresh blocklist cache on DB update

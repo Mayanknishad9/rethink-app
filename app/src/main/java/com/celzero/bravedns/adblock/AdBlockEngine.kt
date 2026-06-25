@@ -24,7 +24,7 @@ class AdBlockEngine {
         val normalized = domain.lowercase().trimEnd('.')
         if (blocklist.contains(normalized)) return true
         // suffix match: ads.example.com blocked if example.com is listed
-        return blocklist.any { normalized == it || normalized.endsWith(".") }
+        return blocklist.any { normalized == it || normalized.endsWith(".$it") }
     }
 
     fun blocklistSize(): Int = blocklist.size
